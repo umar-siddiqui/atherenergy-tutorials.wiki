@@ -100,9 +100,10 @@ a [Sails v1](https://sailsjs.com) application
   ```
 * App starts at port `:80` of host machine
 
-## Execute test case locally in TEST environment (Run local setup first)
+## Execute test case locally in TEST environment 
+(Run local setup first)
 
-* Create a test database and role
+* Create a test database
   ```bash
   psql -U postgres postgres
   ```
