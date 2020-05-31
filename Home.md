@@ -56,8 +56,8 @@ a [Sails v1](https://sailsjs.com) application
 ## Production setup
 
 ### Prerequisite
-* Docker version 19+
-* docker-compose version 1.25.5
+* Docker version
+* docker-compose
 * GIT
 
 ### Steps
