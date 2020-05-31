@@ -56,7 +56,7 @@
       -H "Content-Type: application/json" \
       -H "Authorization: Bearer FASDASDASDASD_somerandomkey_34fqfsffwfevvwEWEWQ"
 
-  # Fetch all tutorial who title contains Nodejs
+  # Fetch all tutorials who title contains Nodejs
   curl -X GET "http://18.157.118.128/api/v1/tutorial?title=Nodejs" \
     -H "accept: text/json" \
     -H "Content-Type: application/json" \
