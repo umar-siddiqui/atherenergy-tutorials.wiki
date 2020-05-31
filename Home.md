@@ -7,6 +7,7 @@ a [Sails v1](https://sailsjs.com) application
 > [https://github.com/umar-siddiqui/atherenergy-tutorials/pull/1](https://github.com/umar-siddiqui/atherenergy-tutorials/pull/1)
 
 ### REST API DOCUMENTS
+**Sample examples of documentation use hosted demo app in PRODUCTION enviroment** 
 * [Create tutorial](https://github.com/umar-siddiqui/atherenergy-tutorials/wiki/Create-tutorial)
 * [Fetch Tutorials](https://github.com/umar-siddiqui/atherenergy-tutorials/wiki/Fetch-Tutorials)
 * [Show Tutorial](https://github.com/umar-siddiqui/atherenergy-tutorials/wiki/Show-Tutorial)
