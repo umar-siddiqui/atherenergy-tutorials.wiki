@@ -54,7 +54,7 @@
 
 * **Sample Call:**
 
-  ```javascript
+  ```bash
   curl -X POST "http://18.157.118.128/api/v1/tutorial" \
       -H "accept: text/json" \
       -H "Content-Type: application/json" \
