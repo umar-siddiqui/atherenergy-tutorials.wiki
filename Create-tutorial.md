@@ -22,14 +22,14 @@
 
    **Required:**
 
-   `title=[string]`
-   `author=[string]`
-   `status=[string]`
+   `title=[string]`<br />
+   `author=[string]`<br />
+   `status=[string]('draft', 'published', 'retracted')`<br />
 
    **Optional:**
 
-   `content=[string]`
-   `summary=[string]`
+   `content=[string]`<br />
+   `summary=[string]`<br />
   
 
 * **Success Response:**
