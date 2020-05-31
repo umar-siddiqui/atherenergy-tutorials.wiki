@@ -12,7 +12,7 @@
 
 * **Header**
 
-  `Authorization Bearer=[token]`
+  `Authorization Bearer=[apiKey]`
   
 * **URL Params**
   
@@ -22,6 +22,9 @@
   `status=[string]('draft', 'published', 'retracted')`<br />
   `limit=[integer]`<br />
   `skip=[integer]`<br />
+  `page=[integer]`<br />
+  `pageLimit=[integer](default:50)`<br />
+
 
 * **Data Params**
 
