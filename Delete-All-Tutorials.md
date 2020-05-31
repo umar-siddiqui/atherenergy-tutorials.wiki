@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /tutorial/destroy-all
+  `/api/v1/tutorial/destroy-all`
 
 * **Method:**
 
