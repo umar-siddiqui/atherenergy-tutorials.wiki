@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /tutorial/:id
+  /api/v1/tutorial/:id
 
 * **Method:**
 
