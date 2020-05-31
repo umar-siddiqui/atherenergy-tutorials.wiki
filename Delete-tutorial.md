@@ -12,7 +12,7 @@
 
 * **Header**
 
-  `Authorization Bearer=[apiKey]`
+  `Authorization: Bearer [apiKey]`
   
 *  **URL Params**
 
