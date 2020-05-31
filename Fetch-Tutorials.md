@@ -1,0 +1,54 @@
+**Fetch Tutorials**
+  
+    Should be able to fetch all or filtered tutorials.
+
+* **URL**
+
+  /tutorial
+
+* **Method:**
+
+  `GET`
+
+* **Header**
+
+  `Authorization Bearer=[token]`
+  
+* **URL Params**
+  
+  **Optional**
+
+  `title=[string]`<br />
+  `status=[string]('draft', 'published', 'retracted')`<br />
+  `limit=[integer]`<br />
+  `skip=[integer]`<br />
+
+* **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `[{"createdAt":1590896395729,"updatedAt":1590896395729,"id":1,"title":"Nodejs Tutorial 101","summary":"This is a nodejs tutorial","author":"John Smit","status":"draft","content":"First tutorial"}]`
+ 
+* **Error Response:**
+
+  * **Code:** 401 UNAUTHORIZED <br />
+    **Content:** `Unauthorized`
+
+    OR
+
+  * **Code:** 500 Internal Server Error <br />
+    **Content:** `Internal Server Error`
+
+* **Sample Call:**
+
+  ```bash
+  curl -X GET "http://18.157.118.128/api/v1/tutorial" \
+      -H "accept: text/json" \
+      -H "Content-Type: application/json" \
+      -H "Authorization: Bearer FASDASDASDASD_somerandomkey_34fqfsffwfevvwEWEWQ" \
+      -d 'status=draft'
+
+  ```
