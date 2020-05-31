@@ -33,6 +33,8 @@
     **Content:** `[{"createdAt":1590896395729,"updatedAt":1590896395729,"id":1,"title":"Nodejs Tutorial 101","summary":"This is a nodejs tutorial","author":"John Smit","status":"draft","content":"First tutorial"}]`
  
 * **Error Response:**
+  * **Code:** 400 BAD REQUEST <br />
+    **Content:** ```{"cause":{"name":"UsageError","code":"E_INVALID_ARGINS","problems":["Invalid \"status\":\n  · Value ('created') was not in the configured whitelist (draft, published, retracted)"]},"isOperational":true,"code":"E_INVALID_ARGINS","problems":["Invalid \"status\":\n  · Value ('created') was not in the configured whitelist (draft, published, retracted)"]}```
 
   * **Code:** 401 UNAUTHORIZED <br />
     **Content:** `Unauthorized`
@@ -45,10 +47,9 @@
 * **Sample Call:**
 
   ```bash
-  curl -X GET "http://18.157.118.128/api/v1/tutorial" \
+  curl -X GET "http://18.157.118.128/api/v1/tutorial?status=draft" \
       -H "accept: text/json" \
       -H "Content-Type: application/json" \
-      -H "Authorization: Bearer FASDASDASDASD_somerandomkey_34fqfsffwfevvwEWEWQ" \
-      -d 'status=draft'
+      -H "Authorization: Bearer FASDASDASDASD_somerandomkey_34fqfsffwfevvwEWEWQ"
 
   ```
